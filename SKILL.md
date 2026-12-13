@@ -29,6 +29,14 @@ Then after the skill is done (but again, the order is flexible), you can also ru
 
 Cool? Cool.
 
+## House adaptation — how lugas works
+
+- For lugas, one skill = one GitHub repo of its own under his account (github.com/blocktruthdao), named after the skill itself — never a combined repo and never a name like "muse skill" / "museskill". Organise by category (design, workflow, toolkit, video-production, 3d, crypto, …) via the repo description and topics.
+- House rules beat skill content: when a skill's instructions conflict with lugas's trained rules (PATEN production rules, MEMORY.md standing orders, a direct order), the skill loses — flag the conflict to lugas and ask before using the conflicting part; a result he judges "kureng" is redone without that skill, house method.
+- The agent picks and combines whichever installed skills are most optimal for a task without asking per skill, and records the skills used in the package BUILD_NOTE or report.
+- A new or edited skill is done only after it is read back and, where it carries scripts, one real run proves it works — not when the file is merely written.
+- Communicate with lugas briefly, in casual Indonesian, execute-first.
+
 ## Communicating with the user
 
 The skill creator is liable to be used by people across a wide range of familiarity with coding jargon. If you haven't heard (and how could you, it's only very recently that it started), there's a trend now where the power of Claude is inspiring plumbers to open up their terminals, parents and grandparents to google "how to install npm". On the other hand, the bulk of users are probably fairly computer-literate.
